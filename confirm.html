@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Builder</title>
+    <link id="confirmLink" rel="stylesheet" href="template1.css">
+</head>
+<body>
+    <!-- navigation bar -->
+    <div id="navbar">
+        <p id="webName">Resume Builder</p>
+        
+        <div id="navDiv">
+            <label for="accent">Accent:</label>
+            <select id="accent">
+                <option value="Default">Default</option>
+                <option value="CherryBlossom"> CherryBlossom </option>
+                <option value="BeachSunset">BeachSunset</option>
+                
+            </select>
+
+            <!-- for different templates -->
+            <select id="template">
+                <option value="Template1" selected>Template 1</option>
+                <option value="Template2">Template 2</option>
+            </select>
+
+
+            <!-- for different font style -->
+            <label id="label1" for="font">Font:</label>
+            <select id="font">
+                <option value="Arial">Arial</option>
+                <option value="Calibri">Calibri</option>
+                <option value="Georgia">Georgia</option>
+                <option value="TimesNewRoman">TimesNewRoman</option>
+            </select>
+
+            <button id="downloadPDF"> Download PDF </button>
+        </div>        
+    </div>
+
+
+    <div id="mainContainer">
+
+        <!-- For left side -->
+        <div id="left">
+            <form id="form">
+                <section>
+                    <h2>Personal Details</h2>
+
+                    <label for="fullname"><b>Full Name</b></label> 
+                    <br>
+                    <input  type="text" id="fullname">
+                    
+                    <br><br>
+
+                    <label for="mail"><b>Email</b></label>
+                    <br>
+                    <input type="email" id="mail">
+                    
+                    <br><br>
+
+                    <label for="telephone"><b>Phone</b></label>
+                    <br>
+                    <input type="tel" id="telephone">
+
+                    <br><br>
+                    <label for="address"><b>Address</b></label>
+                    <br>
+                    <input type="text" id="address" placeholder="Optional">
+                </section>
+
+
+                <section>
+                    <h2>Education</h2>
+                    
+                    <div id="educationContainer"></div>
+                    
+                    <button type="button" id="addEducation">+Add</button>
+                    <button type="button" id="removeEducation">-Remove</button>
+                </section>
+
+
+                <section>
+                    <h2>Skills</h2>
+                
+                    <div id="skillContainer"></div>
+
+                    <button type="button" id="addSkill">+Add</button>
+                    <button type="button" id="removeSkill">-Remove</button>
+                </section>
+
+
+                <section>
+                    <h2>Projects</h2>
+                    <!-- <textarea id="projects" rows="5"></textarea> -->
+                    <div id="projectContainer"></div>
+
+                    <button type="button" id="addProject">+Add</button>
+                    <button type="button" id="removeProject">-Remove</button>
+                </section>
+
+        
+                <section>
+                    
+                    <h2>Experience</h2>
+                    <div id="experienceContainer"></div>
+
+                    <button type="button" id="addExp">+Add</button>
+                    <button type="button" id="removeExp">-Remove</button>
+                </section>
+
+                <section>
+                    <h2>Professional Summary</h2>
+                    <textarea id="summary" rows="5"></textarea>
+                </section>
+            </form>
+        </div>
+
+
+        <!-- For right side -->
+        <div id="right">
+
+            <!-- right header -->
+            <div id="header">
+                <!-- <img src="SpiderMan.jpg" alt="Profile Picture"> -->
+                <div id="headerInfo">
+                    <h2 id="previewName">Your Name</h2>
+                    <p id="previewMail">Email </p>
+                    <p id="previewTele">telephone </p>
+                    <p id="previewAdd">Address</p>
+                </div>
+                <img src="SpiderMan.jpg" alt="Profile Picture">
+            </div>
+
+            <!-- <hr> -->
+
+            <section>
+                <h2 class="topic">Professional Summary</h2>
+                <p id="previewSumarry"></p>
+            </section>
+
+            <!-- <hr> -->
+
+            <section id="educationRight">
+                <h2 class="topic">Education</h2>
+                
+            </section>
+
+            <!-- <hr> -->
+
+            <section id="skillRight">
+                <h2 class="topic">Skills</h2>
+
+            </section>
+
+            <!-- <hr> -->
+
+            <section id="projectRight">
+                <h2 class="topic">Projects</h2>
+
+                
+            </section>
+
+            <!-- <hr> -->
+
+            <section id="RightExperinece">
+                <h2 class="topic">Experience</h2>
+                
+            </section>
+        
+        </div>
+
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.14.0/html2pdf.bundle.min.js"></script>
+    <script src="confirm.js"></script>
+</body>
+</html>\
